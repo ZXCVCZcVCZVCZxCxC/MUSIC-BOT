@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Invite — 𝐌𝐔𝐒𝐈𝐂 𝐁𝐎𝐓</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#7c3aed;
+      --muted:#94a3b8;
+      --glass: rgba(255,255,255,0.03);
+      --glass-2: rgba(255,255,255,0.02);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      background:linear-gradient(180deg,var(--bg),#071021);
+      color:#e6eef8;
+      -webkit-font-smoothing:antialiased
+    }
+    .container{max-width:1100px;margin:40px auto;padding:24px}
+    header{display:flex;align-items:center;gap:18px}
+    .logo{
+      width:64px;height:64px;
+      border-radius:12px;
+      overflow:hidden;
+      box-shadow:0 6px 30px rgba(124,58,237,0.16);
+      flex-shrink:0;
+    }
+    .logo img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+    }
+    h1{margin:0;font-size:28px}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:24px;margin-top:28px}
+    .card{background:linear-gradient(180deg,var(--card),#06101a);border-radius:14px;padding:18px;box-shadow:0 8px 30px rgba(2,6,23,0.6);border:1px solid var(--glass-2)}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:10px;font-weight:600;text-decoration:none;cursor:pointer}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),#06b6d4);color:white}
+    .btn-ghost{background:transparent;border:1px solid var(--glass);color:var(--muted)}
+
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+    .feature{padding:12px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border:1px solid var(--glass);min-height:90px}
+    .feature h3{margin:0 0 8px;font-size:15px}
+    .feature p{margin:0;color:var(--muted);font-size:13px}
+
+    .right-hero{display:flex;flex-direction:column;gap:12px}
+    .stat{display:flex;justify-content:space-between;align-items:center}
+    .stat strong{font-size:20px}
+
+    footer{margin-top:34px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* Modal styles */
+    .modal-overlay{
+      position:fixed;
+      top:0;left:0;right:0;bottom:0;
+      background:rgba(0,0,0,0.6);
+      display:none;
+      align-items:center;
+      justify-content:center;
+      z-index:999;
+    }
+    .modal{
+      background:rgba(15,23,36,0.95);
+      border-radius:14px;
+      padding:20px;
+      max-width:500px;
+      width:90%;
+      color:#e6eef8;
+      box-shadow:0 0 30px rgba(0,0,0,0.5);
+      border:1px solid var(--glass);
+    }
+    .modal h2{margin-top:0}
+    .cmd-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+    .cmd{background:var(--glass);padding:8px 12px;border-radius:8px;border:1px solid rgba(255,255,255,0.05);color:var(--muted);font-weight:600;font-size:14px}
+    .close-btn{
+      margin-top:16px;
+      padding:8px 14px;
+      background:linear-gradient(90deg,var(--accent),#06b6d4);
+      border:none;
+      border-radius:8px;
+      color:white;
+      cursor:pointer;
+      font-weight:600;
+    }
+
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .features{grid-template-columns:repeat(2,1fr)}
+      .right-hero{order:2}
+    }
+    @media (max-width:520px){
+      .features{grid-template-columns:1fr}
+      header{gap:12px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <img src="https://media.discordapp.net/attachments/1399085982086725828/1403984038435360928/render.png?ex=68998987&is=68983807&hm=92e0096485d2a0dc52fbad02b8ae24a752b0437bbfcf93f0654373618b471544&=&format=webp&quality=lossless&width=491&height=458" alt="Bot Logo">
+      </div>
+      <div>
+        <h1> 𝐌𝐔𝐒𝐈𝐂 𝐁𝐎𝐓 — Official Invite</h1>
+        <p class="lead">Invite the music bot to your server, play high-quality tracks, and manage playlists with slash commands.</p>
+      </div>
+    </header>
+
+    <main class="hero">
+      <section class="card">
+        <h2 style="margin:0 0 8px">Add CRIME MUSIC !! to your Discord</h2>
+        <p style="margin:0;color:var(--muted)">Click <strong>Invite</strong> to authorize the bot for your server. You can customize permissions before adding.</p>
+
+        <div style="margin-top:14px" class="actions">
+          <a class="btn btn-primary" href="https://discord.com/oauth2/authorize?client_id=1403758722232090624&permissions=8&integration_type=0&scope=bot" target="_blank" rel="noopener noreferrer">🔗 Invite</a>
+          <div class="btn btn-ghost" id="openCommands">📜 Commands</div>
+          <a class="btn btn-ghost" href="https://discord.gg/RAFjNP76mf" target="_blank">💬 Support Server</a>
+        </div>
+
+        <div class="features">
+          <div class="feature">
+            <h3>🎶 High-quality Playback</h3>
+            <p>Stream music from YouTube, Spotify, SoundCloud and more with gapless playback.</p>
+          </div>
+          <div class="feature">
+            <h3>⚙️ Slash Commands</h3>
+            <p>Full slash-command support (/play, /pause, /queue, /skip, /volume, /np).</p>
+          </div>
+          <div class="feature">
+            <h3>🔒 Permission Safe</h3>
+            <p>Uses only the permissions it needs — manageable role controls and DJ role support.</p>
+          </div>
+        </div>
+      </section>
+
+      <aside class="right-hero">
+        <div class="card">
+          <div class="stat"><span>Servers</span><strong id="servers">12,345</strong></div>
+          <div class="stat" style="margin-top:6px"><span>Users listening</span><strong id="listeners">48,302</strong></div>
+          <div style="margin-top:12px;color:var(--muted);font-size:13px">These stats update in real-time on the bot dashboard.</div>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      Made by Mafi ! — <span style="color:var(--muted)">©</span> 2025
+    </footer>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="commandModal">
+    <div class="modal">
+      <h2>Bot Commands</h2>
+      <div class="cmd-list">
+        <div class="cmd">/play &lt;query/url&gt;</div>
+        <div class="cmd">/pause</div>
+        <div class="cmd">/resume</div>
+        <div class="cmd">/skip</div>
+        <div class="cmd">/queue</div>
+        <div class="cmd">/nowplaying</div>
+        <div class="cmd">/volume &lt;0-100&gt;</div>
+        <div class="cmd">/loop</div>
+        <div class="cmd">/stop</div>
+        <div class="cmd">/playlist save &lt;name&gt;</div>
+        <div class="cmd">/playlist load &lt;name&gt;</div>
+      </div>
+      <button class="close-btn" id="closeCommands">Close</button>
+    </div>
+  </div>
+
+  <script>
+    const openBtn = document.getElementById("openCommands");
+    const closeBtn = document.getElementById("closeCommands");
+    const modal = document.getElementById("commandModal");
+
+    openBtn.addEventListener("click", () => {
+      modal.style.display = "flex";
+    });
+    closeBtn.addEventListener("click", () => {
+      modal.style.display = "none";
+    });
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) {
+        modal.style.display = "none";
+      }
+    });
+  </script>
+</body>
+</html>
